@@ -105,14 +105,12 @@ I'm a **full stack engineer and software engineering lead** based in **Dubai, UA
 
 </div>
 
-<!-- Spotify card: reconnect at https://spotify-github-profile.kittinanx.com, then uncomment
----
-
 ### 🎧 Currently vibing to
 
+<div align="center">
 <a href="https://github.com/kittinan/spotify-github-profile">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=jr0k6ssquxv9r318e2dgkoe4b&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color_cover=true" alt="Spotify now playing" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=jr0k6ssquxv9r318e2dgkoe4b&cover_image=true&theme=novatorem&show_offline=true&background_color=1a1b27&interchange=false&bar_color=0e75b6&bar_color_cover=true" alt="Spotify now playing" />
 </a>
--->
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:0e75b6&height=100&section=footer" width="100%" alt="" />
