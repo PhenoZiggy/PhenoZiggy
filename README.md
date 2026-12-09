@@ -23,14 +23,14 @@
 
 ### 👋 About me
 
-I'm a **full stack engineer and software engineering lead** based in **Dubai, UAE**. I build production systems end to end frontend, backend, database, cloud and CI/CD and I've shipped them across **aviation, fintech and healthcare**.
+I'm a **full stack engineer and software engineering lead** based in **Dubai, UAE**. I build production systems end to end — frontend, backend, database, cloud and CI/CD — and I've shipped them across **aviation, fintech and healthcare**.
 
 - 🏗️ Leading a team of 5 developers building a mission-critical **Aviation ERP** (.NET, Angular, PHP, MSSQL, PostgreSQL, Redis on AWS)
-- 💳 Scaled a production **fintech platform** React, Node.js, Hapi.js, RabbitMQ and Redis for high-volume transaction processing
+- 💳 Scaled a production **fintech platform** — React, Node.js, Hapi.js, RabbitMQ and Redis for high-volume transaction processing
 - 🏥 Built secure **healthcare applications** with Next.js, NestJS, TypeORM and Keycloak IAM
 - ⚙️ Set up **CI/CD pipelines** on Azure and AWS, server migrations, and Datadog observability
 - 🧩 Built reusable **React / Tailwind component libraries** used across teams
-- 🎓 BSc (Hons) in IT, specialising in Software Engineering **SLIIT**
+- 🎓 BSc (Hons) in IT, specialising in Software Engineering — **SLIIT**
 - ✍️ I write about engineering problems I've solved on [Medium](https://medium.com/@it20016852)
 - 💬 Ask me about **Next.js, React, NestJS, .NET, Angular, system design**
 
@@ -93,17 +93,19 @@ I'm a **full stack engineer and software engineering lead** based in **Dubai, UA
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=phenoziggy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=phenoziggy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive time" />
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
 
 <img src="https://streak-stats.demolab.com?user=phenoziggy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=phenoziggy&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
-</a>
-
 </div>
 
+<!-- Spotify card: reconnect at https://spotify-github-profile.kittinanx.com, then uncomment
 ---
 
 ### 🎧 Currently vibing to
@@ -111,5 +113,6 @@ I'm a **full stack engineer and software engineering lead** based in **Dubai, UA
 <a href="https://github.com/kittinan/spotify-github-profile">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=jr0k6ssquxv9r318e2dgkoe4b&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color_cover=true" alt="Spotify now playing" />
 </a>
+-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:0e75b6&height=100&section=footer" width="100%" alt="" />
