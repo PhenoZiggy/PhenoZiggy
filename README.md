@@ -4,7 +4,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Angular+%2B+.NET+%2B+SQL+Server+on+AWS;Building+enterprise+ERP+%26+SaaS+platforms;React+%2F+Next.js+for+the+fun+stuff;Based+in+Dubai%2C+UAE+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Full+Stack+Engineer+%E2%80%A2+Software+Engineering+Lead;Next.js+%E2%80%A2+React+%E2%80%A2+NestJS+%E2%80%A2+Node.js;Angular+%E2%80%A2+.NET+%E2%80%A2+MSSQL+%E2%80%A2+PostgreSQL;Aviation+ERP+%E2%80%A2+Fintech+%E2%80%A2+Healthcare;AWS+%E2%80%A2+Azure+%E2%80%A2+CI%2FCD+%E2%80%A2+Docker;Based+in+Dubai%2C+UAE+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,40 +23,69 @@
 
 ### 👋 About me
 
-I'm a full stack engineer based in **Dubai, UAE**, currently leading software engineering and delivering enterprise systems end to end — from database design to deployment.
+I'm a **full stack engineer and software engineering lead** based in **Dubai, UAE**. I build production systems end to end — frontend, backend, database, cloud and CI/CD and I've shipped them across **aviation, fintech and healthcare**.
 
-- 🏗️ Building **ERP and multi-tenant SaaS platforms** with Angular, .NET, SQL Server and AWS
-- 👨‍🏫 Leading and mentoring a team of associate software engineers
+- 🏗️ Leading a team of 5 developers building a mission-critical **Aviation ERP** (.NET, Angular, PHP, MSSQL, PostgreSQL, Redis on AWS)
+- 💳 Scaled a production **fintech platform** — React, Node.js, Hapi.js, RabbitMQ and Redis for high-volume transaction processing
+- 🏥 Built secure **healthcare applications** with Next.js, NestJS, TypeORM and Keycloak IAM
+- ⚙️ Set up **CI/CD pipelines** on Azure and AWS, server migrations, and Datadog observability
+- 🧩 Built reusable **React / Tailwind component libraries** used across teams
 - 🎓 BSc (Hons) in IT, specialising in Software Engineering — **SLIIT**
-- ✍️ Writing about engineering problems I've solved on [Medium](https://medium.com/@it20016852)
-- 💬 Ask me about **Angular, .NET, React, system design**
-- ⚡ Fun fact: I think I'm funny. The jury is still out.
+- ✍️ I write about engineering problems I've solved on [Medium](https://medium.com/@it20016852)
+- 💬 Ask me about **Next.js, React, NestJS, .NET, Angular, system design**
 
 <!-- Optional: uncomment if you want recruiters to see it here too -->
 <!-- - 🔍 Open to **Senior Full Stack / Software Engineer** roles in the UAE -->
 
 ---
 
+### 💼 Experience
+
+| Role | Company | Period | Highlights |
+|---|---|---|---|
+| **Software Engineering Lead** | UUDS AERO DWC, Dubai | Jan 2025 – Present | Aviation ERP architecture, team of 5, CI/CD and AWS infrastructure |
+| **Software Engineer** (Full Stack) | ICP Technologies, Sri Lanka | Jul 2024 – Nov 2024 | Fintech transaction engine, AlmaLinux server migration, Azure pipelines |
+| **Associate Software Engineer** (Full Stack) | ICP Technologies, Sri Lanka | Jan 2023 – Jul 2024 | Healthcare apps with Next.js, NestJS, Keycloak; mentored 4 interns |
+| **Intern Frontend Developer** | Atlas Labs, Sri Lanka | Apr 2022 – Dec 2022 | Next.js + Tailwind UI, component library, MobX |
+
+---
+
 ### 🛠️ Tech stack
 
-**Core stack**
+**Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,dotnet,cs,ts,aws&theme=dark" alt="Core stack" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" height="48" />
-</p>
+<img src="https://skillicons.dev/icons?i=ts,js,cs,dotnet,php,java,python,c,cpp&theme=dark" alt="Languages" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,html,css,sass,tailwind,bootstrap&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,vue,redux,tailwind,materialui,bootstrap,html,css,sass&theme=dark" alt="Frontend" />
+<br/>
+<img src="https://img.shields.io/badge/MobX-FF9955?style=flat-square&logo=mobx&logoColor=white" alt="MobX" />
 
-**Backend & data**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,php,c,mysql,postgres,mongodb,sqlite,firebase&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,dotnet&theme=dark" alt="Backend" />
+<br/>
+<img src="https://img.shields.io/badge/Hapi.js-1F2937?style=flat-square" alt="Hapi.js" />
+<img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" />
+<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
 
-**DevOps & tools**
+**Databases, caching & messaging**
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman,figma,ps,ai&theme=dark" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase,redis,rabbitmq&theme=dark" alt="Databases" />
+<br/>
+<img src="https://img.shields.io/badge/MSSQL-CC2927?style=flat-square" alt="MSSQL" />
+
+**Cloud, DevOps & tools**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,git,github,bitbucket,postman,figma&theme=dark" alt="DevOps" />
+<br/>
+<img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog" />
+<img src="https://img.shields.io/badge/AlmaLinux-000000?style=flat-square&logo=almalinux&logoColor=white" alt="AlmaLinux" />
+
+**Mobile**
+
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark" alt="Mobile" />
 
 ---
 
