@@ -23,14 +23,14 @@
 
 ### 👋 About me
 
-I'm a **full stack engineer and software engineering lead** based in **Dubai, UAE**. I build production systems end to end — frontend, backend, database, cloud and CI/CD and I've shipped them across **aviation, fintech and healthcare**.
+I'm a **full stack engineer and software engineering lead** based in **Dubai, UAE**. I build production systems end to end frontend, backend, database, cloud and CI/CD and I've shipped them across **aviation, fintech and healthcare**.
 
 - 🏗️ Leading a team of 5 developers building a mission-critical **Aviation ERP** (.NET, Angular, PHP, MSSQL, PostgreSQL, Redis on AWS)
-- 💳 Scaled a production **fintech platform** — React, Node.js, Hapi.js, RabbitMQ and Redis for high-volume transaction processing
+- 💳 Scaled a production **fintech platform** React, Node.js, Hapi.js, RabbitMQ and Redis for high-volume transaction processing
 - 🏥 Built secure **healthcare applications** with Next.js, NestJS, TypeORM and Keycloak IAM
 - ⚙️ Set up **CI/CD pipelines** on Azure and AWS, server migrations, and Datadog observability
 - 🧩 Built reusable **React / Tailwind component libraries** used across teams
-- 🎓 BSc (Hons) in IT, specialising in Software Engineering — **SLIIT**
+- 🎓 BSc (Hons) in IT, specialising in Software Engineering **SLIIT**
 - ✍️ I write about engineering problems I've solved on [Medium](https://medium.com/@it20016852)
 - 💬 Ask me about **Next.js, React, NestJS, .NET, Angular, system design**
 
